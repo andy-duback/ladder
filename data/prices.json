@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-10T15:20:16Z",
+ "updated": "2026-12-11T11:07:08Z",
  "repo": "andy-duback/ladder",
  "tickers": {
   "GOOGL": {
    "last": {
     "date": "2026-12-10",
-    "close": 277.9,
-    "adj": 277.9
+    "close": 271.98,
+    "adj": 271.98
    },
    "from": {
     "2026-11-11": {
@@ -25,8 +25,8 @@
   "MU": {
    "last": {
     "date": "2026-12-10",
-    "close": 742.78,
-    "adj": 742.78
+    "close": 709.77,
+    "adj": 709.77
    },
    "from": {
     "2026-11-13": {
@@ -45,8 +45,8 @@
   "NVDA": {
    "last": {
     "date": "2026-12-10",
-    "close": 128.4401,
-    "adj": 128.4401
+    "close": 125.57,
+    "adj": 125.57
    },
    "from": {
     "2026-11-12": {
@@ -65,8 +65,8 @@
   "SLV": {
    "last": {
     "date": "2026-12-10",
-    "close": 40.3295,
-    "adj": 40.3295
+    "close": 39.27,
+    "adj": 39.27
    },
    "from": {
     "2026-11-11": {
@@ -85,18 +85,18 @@
   "TSM": {
    "last": {
     "date": "2026-12-10",
-    "close": 331.8,
-    "adj": 331.8
+    "close": 324.26,
+    "adj": 324.26
    },
    "from": {
     "2026-11-11": {
      "date": "2026-11-11",
      "close": 413.35,
-     "adj": 413.35,
+     "adj": 412.0667,
      "lowClose": 318.71,
      "highClose": 413.35,
-     "lowAdj": 318.71,
-     "highAdj": 413.35
+     "lowAdj": 317.7205,
+     "highAdj": 412.0667
     }
    },
    "name": "Taiwan Semiconductor Manufacturing Company Limited",
